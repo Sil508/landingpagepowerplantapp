@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="i18n-title" content="how.meta.title" />
+    <meta name="i18n-description" content="how.meta.description" />
+    <meta
+      name="description"
+      content="Schat opbrengst, verbruik, batterij en jaarkosten in voor jouw woning in Nederland. Indicatief — geen live monitoring."
+    />
+    <title>
+      Zonnepanelen en thuisbatterij berekenen | Hoe PowerPlant werkt
+    </title>
+    <link
+      rel="canonical"
+      href="https://www.powerplantapp.nl/hoe-het-werkt.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://www.powerplantapp.nl/hoe-het-werkt.html"
+    />
+    <meta
+      property="og:title"
+      content="Zonnepanelen en thuisbatterij berekenen | Hoe PowerPlant werkt"
+    />
+    <meta
+      property="og:description"
+      content="Schat opbrengst, verbruik, batterij en jaarkosten in voor jouw woning in Nederland. Indicatief — geen live monitoring."
+    />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.png" width="40" height="40" alt="" />
+          <span>PowerPlant</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html#features" data-i18n="nav.features">Functies</a>
+          <a href="index.html#pro" data-i18n="nav.pro">Pro</a>
+          <a href="index.html#download" data-i18n="nav.download">Download</a>
+          <a href="hoe-het-werkt.html" data-i18n="nav.how" aria-current="page"
+            >Hoe het werkt</a
+          >
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <button
+            type="button"
+            class="lang-toggle"
+            id="lang-toggle"
+            data-i18n="nav.lang"
+            data-i18n-aria="nav.langAria"
+            aria-label="Switch to English"
+          >
+            EN
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="how-page">
+      <article class="how-inner">
+        <a class="back-link" href="index.html" data-i18n="how.back"
+          >← Terug naar PowerPlant</a
+        >
+        <h1 data-i18n="how.title">Hoe PowerPlant werkt</h1>
+        <p class="how-lead" data-i18n="how.lead">
+          PowerPlant is een rekentool, geen live monitoring-app. Je vult jouw
+          situatie in en krijgt een indicatieve inschatting van zonne-opbrengst,
+          verbruik, batterijgebruik en jaarkosten — zodat je beter kunt
+          beoordelen of zonnepanelen en een thuisbatterij de moeite waard zijn.
+        </p>
+        <p data-i18n="how.audience">
+          De app is bedoeld voor huishoudens in Nederland.
+        </p>
+
+        <nav class="how-toc" aria-label="On this page">
+          <a href="#voor-wie" data-i18n="how.who.title">Voor wie is PowerPlant?</a>
+          <a href="#invoer" data-i18n="how.inputs.title">Wat je invult</a>
+          <a href="#opbrengst" data-i18n="how.prod.title"
+            >Hoe de zonne-opbrengst wordt berekend</a
+          >
+          <a href="#verbruik" data-i18n="how.usage.title"
+            >Hoe verbruik en batterij meedoen</a
+          >
+          <a href="#kosten" data-i18n="how.costs.title"
+            >Hoe de kosten worden geschat</a
+          >
+          <a href="#niet" data-i18n="how.not.title">Wat PowerPlant niet is</a>
+          <a href="#bronnen" data-i18n="how.sources.title">Bronnen</a>
+          <a href="#faq" data-i18n="how.faq.title">Veelgestelde vragen</a>
+        </nav>
+
+        <section id="voor-wie" aria-labelledby="who-title">
+          <h2 id="who-title" data-i18n="how.who.title">Voor wie is PowerPlant?</h2>
+          <p data-i18n="how.who.intro">PowerPlant is handig als je wilt:</p>
+          <ul>
+            <li data-i18n="how.who.li1">
+              zonnepanelen-opbrengst berekenen voor jouw locatie en
+              dakoriëntatie.
+            </li>
+            <li data-i18n="how.who.li2">
+              inschatten wat een thuisbatterij doet voor eigen verbruik en
+              jaarkosten.
+            </li>
+            <li data-i18n="how.who.li3">
+              vooraf rekenen zonder slimme meter, omvormer-koppeling of account.
+            </li>
+          </ul>
+          <p data-i18n="how.who.note">
+            De app vervangt geen installatieadvies of offerte, maar helpt je om
+            sneller een realistisch beeld te vormen.
+          </p>
+        </section>
+
+        <section id="invoer" aria-labelledby="inputs-title">
+          <h2 id="inputs-title" data-i18n="how.inputs.title">Wat je invult</h2>
+          <ul>
+            <li data-i18n="how.inputs.li1">
+              Locatie — via GPS of een Nederlands adres.
+            </li>
+            <li data-i18n="how.inputs.li2">
+              Zonnepanelen — vermogen (Wp), helling, oriëntatie en
+              systeemrendement (eventueel meerdere oriëntaties).
+            </li>
+            <li data-i18n="how.inputs.li3">
+              Verbruik — woningtype, aantal bewoners en selecteer apparaten, of
+              een aangepast jaarverbruik.
+            </li>
+            <li data-i18n="how.inputs.li4">
+              Batterij — capaciteit, bruikbare opslag en rendement.
+            </li>
+            <li data-i18n="how.inputs.li5">
+              Tarieven — inkoop- en teruglevertarieven, vaste kosten; ook
+              dynamische tarieven zijn mogelijk.
+            </li>
+          </ul>
+        </section>
+
+        <section id="opbrengst" aria-labelledby="prod-title">
+          <h2 id="prod-title" data-i18n="how.prod.title">
+            Hoe de zonne-opbrengst wordt berekend
+          </h2>
+          <p data-i18n="how.prod.p1">
+            PowerPlant gebruikt een lokaal Nederland-instralingsraster
+            (maandgemiddelden), afgeleid van PVGIS (Europese Commissie / JRC).
+            Voor jouw coördinaten zoekt de app de passende stralingsdata op.
+          </p>
+          <p data-i18n="how.prod.p2">
+            Daarna berekent de app de verwachte productie uit jouw
+            paneelopstelling (Wp, helling, oriëntatie, rendement). Resultaten
+            zijn gebaseerd op maandgemiddelden, niet op het weer van vandaag.
+          </p>
+          <p data-i18n="how.prod.p3">
+            Adreszoeken verloopt via PDOK (Nederlandse overheid).
+          </p>
+          <aside class="how-note">
+            <h3 data-i18n="how.prod.whyTitle">Waarom maandgemiddelden?</h3>
+            <p data-i18n="how.prod.whyBody">
+              Voor een beslissing over panelen of een batterij telt vooral het
+              jaarbeeld, niet één zonnige of bewolkte dag. Maandgemiddelden uit
+              klimaatdata zijn daarvoor stabieler dan korte weersvoorspellingen.
+            </p>
+          </aside>
+        </section>
+
+        <section id="verbruik" aria-labelledby="usage-title">
+          <h2 id="usage-title" data-i18n="how.usage.title">
+            Hoe verbruik en batterij meedoen
+          </h2>
+          <p data-i18n="how.usage.p1">
+            Het verbruik volgt een profiel per maand en per uur (basisverbruik
+            plus apparaten).
+          </p>
+          <p data-i18n="how.usage.p2">
+            Overtollige zonnestroom kan (als je een batterij invult) eerst worden
+            opgeslagen en later worden gebruikt. Wat overblijft gaat naar het net
+            (teruglevering); tekorten komen van het net (import).
+          </p>
+        </section>
+
+        <section id="kosten" aria-labelledby="costs-title">
+          <h2 id="costs-title" data-i18n="how.costs.title">
+            Hoe de kosten worden geschat
+          </h2>
+          <p data-i18n="how.costs.p1">
+            Uit import, export en vaste lasten volgt een indicatief
+            jaarkostenplaatje, plus kerncijfers zoals zelfvoorziening en eigen
+            verbruik van zonnestroom.
+          </p>
+          <p data-i18n="how.costs.p2">
+            De berekening werkt met aparte import- en exporttarieven (geen
+            saldering). Netbeheerkosten en vermindering energiebelasting zitten
+            niet in de standaardberekening.
+          </p>
+          <aside class="how-note">
+            <h3 data-i18n="how.costs.whyTitle">
+              Waarom geen saldering in het model?
+            </h3>
+            <p data-i18n="how.costs.whyBody">
+              In Nederland stopt saldering in 2027. Door import en export apart
+              te rekenen, zie je duidelijker wat zonnestroom en een batterij doen
+              voor je kosten — ook na het einde van saldering en in scenario’s
+              mét dynamische tarieven.
+            </p>
+          </aside>
+        </section>
+
+        <section id="niet" aria-labelledby="not-title">
+          <h2 id="not-title" data-i18n="how.not.title">Wat PowerPlant niet is</h2>
+          <ul>
+            <li data-i18n="how.not.li1">
+              Geen koppeling met je slimme meter of omvormer.
+            </li>
+            <li data-i18n="how.not.li2">
+              Geen real-time monitoring van productie of verbruik.
+            </li>
+            <li data-i18n="how.not.li3">
+              Geen garantie op werkelijke besparing of terugverdientijd.
+            </li>
+          </ul>
+        </section>
+
+        <section id="bronnen" aria-labelledby="sources-title">
+          <h2 id="sources-title" data-i18n="how.sources.title">Bronnen</h2>
+          <ul>
+            <li data-i18n="how.sources.li1">
+              Instraling: PVGIS © European Commission, JRC (via lokaal
+              NL-raster).
+            </li>
+            <li data-i18n="how.sources.li2">Adressen: PDOK Locatieserver.</li>
+          </ul>
+        </section>
+
+        <section id="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title" data-i18n="how.faq.title">Veelgestelde vragen</h2>
+          <div class="how-faq">
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q1">Is dit live data?</h3>
+              <p data-i18n="how.faq.a1">
+                Nee. Het zijn inschattingen op basis van klimaatnormalen en jouw
+                invoer.
+              </p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q2">Hoe nauwkeurig is de berekening?</h3>
+              <p data-i18n="how.faq.a2">
+                Indicatief. Echte opbrengst hangt af van schaduw, exacte
+                installatie, gedrag en tarieven. De app geeft een onderbouwd
+                startpunt, geen garantie.
+              </p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q3">Rekent PowerPlant met saldering?</h3>
+              <p data-i18n="how.faq.a3">
+                Nee. Saldering stopt in Nederland in 2027. Import en export
+                worden apart gerekend, zodat het effect van panelen en batterij
+                duidelijker blijft.
+              </p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q4">
+                Kan ik meerdere dakvlakken invoeren?
+              </h3>
+              <p data-i18n="how.faq.a4">
+                Ja. Je kunt meerdere oriëntaties (dakvlakken) meenemen in de
+                berekening.
+              </p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q5">
+                Werkt het met dynamische energieprijzen?
+              </h3>
+              <p data-i18n="how.faq.a5">
+                Ja. Je kunt met dynamische tarieven rekenen naast vaste inkoop-
+                en teruglevertarieven.
+              </p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q6">Wat heb ik nodig om te starten?</h3>
+              <p data-i18n="how.faq.a6">
+                Alleen een idee van je locatie, panelen (of plannen), verbruik en
+                eventueel batterij. Geen account, geen meter-koppeling.
+              </p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q7">Moet ik een account aanmaken?</h3>
+              <p data-i18n="how.faq.a7">Nee.</p>
+            </div>
+            <div class="how-faq-item">
+              <h3 data-i18n="how.faq.q8">Werkt de app buiten Nederland?</h3>
+              <p data-i18n="how.faq.a8">
+                Locatie en instraling zijn gericht op Nederland.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <p class="how-cta-wrap">
+          <a class="btn btn-primary" href="index.html#download" data-i18n="how.cta"
+            >Download PowerPlant</a
+          >
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" width="44" height="44" alt="" />
+          <div>
+            <strong>PowerPlant</strong>
+            <span data-i18n="footer.tagline"
+              >Energiebalans voor Nederlandse huishoudens</span
+            >
+          </div>
+        </div>
+        <div class="footer-links">
+          <span data-i18n="footer.company">GenCode Utrecht</span>
+          <a href="mailto:support@powerplantapp.nl"
+            >support@powerplantapp.nl</a
+          >
+          <a href="hoe-het-werkt.html" data-i18n="footer.how">Hoe het werkt</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacyverklaring</a>
+          <span data-i18n="footer.rights">© 2026 GenCode Utrecht</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
