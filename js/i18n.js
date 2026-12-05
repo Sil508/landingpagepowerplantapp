@@ -13,6 +13,7 @@ window.PowerPlantI18n = (() => {
       "nav.pro": "Pro",
       "nav.screenshots": "Screenshots",
       "nav.download": "Download",
+      "nav.how": "Hoe het werkt",
       "nav.privacy": "Privacy",
       "nav.lang": "EN",
       "nav.langAria": "Switch to English",
@@ -20,7 +21,7 @@ window.PowerPlantI18n = (() => {
         "Bereken of zonnepanelen en een batterij de moeite waard zijn",
       "hero.lead":
         "PowerPlant is een rekentool: vul je situatie in en krijg een inschatting van opbrengst, verbruik en jaarkosten.",
-      "hero.ctaPrimary": "Download op Google Play",
+      "hero.ctaPrimary": "Download PowerPlant",
       "hero.ctaSecondary": "Bekijk functies",
       "features.eyebrow": "Functies",
       "features.title": "Alles voor een heldere energiebalans",
@@ -51,12 +52,15 @@ window.PowerPlantI18n = (() => {
       "pro.now3": "Meerdere paneeloriëntaties, bijvoorbeeld oost–west.",
       "pro.now4":
         "Jaarverbruik van woning en apparaten aanpassen, en eigen apparaten toevoegen.",
+      "pro.now5": "Dynamische energietarieven.",
+      "pro.now6": "Terugverdientijd voor panelen en batterij.",
+      "pro.now7": "Vergelijk geen systeem, alleen panelen en panelen plus batterij.",
+      "pro.now8":
+        "Vergelijk batterijgrootte (5–20 kWh) en zie wanneer groter nauwelijks meer oplevert.",
+      "pro.now9": "Selectie uit populaire energieleveranciers.",
       "pro.laterTitle": "Later gepland",
-      "pro.later1": "Break-even berekening voor panelen en batterij.",
-      "pro.later2": "Dynamische energietarieven.",
-      "pro.later3": "Selectie uit populaire energieleveranciers.",
-      "pro.later4": "Energiehandelen met de batterij.",
-      "pro.later5": "En meer.",
+      "pro.later1": "Energiehandelen met de batterij.",
+      "pro.later2": "En meer.",
       "screens.eyebrow": "App",
       "screens.title": "Zo ziet PowerPlant eruit",
       "screens.lead":
@@ -70,17 +74,106 @@ window.PowerPlantI18n = (() => {
       "download.eyebrow": "Download",
       "download.title": "Download PowerPlant",
       "download.lead":
-        "Beschikbaar op Google Play. Scan de QR-code of tik erop. De App Store volgt binnenkort.",
+        "Beschikbaar op Google Play en in de App Store. Scan de QR-code of tik erop.",
       "download.play": "Google Play",
       "download.appstore": "App Store",
-      "download.soon": "Binnenkort beschikbaar",
       "download.playHint": "Scan of tik om te downloaden",
-      "download.appstoreHint": "QR-code volgt bij publicatie",
+      "download.appstoreHint": "Scan of tik om te downloaden",
       "footer.tagline": "Energiebalans voor Nederlandse huishoudens",
+      "footer.how": "Hoe het werkt",
       "footer.privacy": "Privacyverklaring",
       "footer.company": "GenCode Utrecht",
       "footer.rights": "© 2026 GenCode Utrecht",
+      "how.meta.title":
+        "Zonnepanelen en thuisbatterij berekenen | Hoe PowerPlant werkt",
+      "how.meta.description":
+        "Schat opbrengst, verbruik, batterij en jaarkosten in voor jouw woning in Nederland. Indicatief — geen live monitoring.",
+      "how.back": "← Terug naar PowerPlant",
+      "how.title": "Hoe PowerPlant werkt",
+      "how.lead":
+        "PowerPlant is een rekentool, geen live monitoring-app. Je vult jouw situatie in en krijgt een indicatieve inschatting van zonne-opbrengst, verbruik, batterijgebruik en jaarkosten — zodat je beter kunt beoordelen of zonnepanelen en een thuisbatterij de moeite waard zijn.",
+      "how.audience":
+        "De app is bedoeld voor huishoudens in Nederland.",
+      "how.who.title": "Voor wie is PowerPlant?",
+      "how.who.intro": "PowerPlant is handig als je wilt:",
+      "how.who.li1":
+        "zonnepanelen-opbrengst berekenen voor jouw locatie en dakoriëntatie.",
+      "how.who.li2":
+        "inschatten wat een thuisbatterij doet voor eigen verbruik en jaarkosten.",
+      "how.who.li3":
+        "vooraf rekenen zonder slimme meter, omvormer-koppeling of account.",
+      "how.who.note":
+        "De app vervangt geen installatieadvies of offerte, maar helpt je om sneller een realistisch beeld te vormen.",
+      "how.inputs.title": "Wat je invult",
+      "how.inputs.li1": "Locatie — via GPS of een Nederlands adres.",
+      "how.inputs.li2":
+        "Zonnepanelen — vermogen (Wp), helling, oriëntatie en systeemrendement (eventueel meerdere oriëntaties).",
+      "how.inputs.li3":
+        "Verbruik — woningtype, aantal bewoners en selecteer apparaten, of een aangepast jaarverbruik.",
+      "how.inputs.li4":
+        "Batterij — capaciteit, bruikbare opslag en rendement.",
+      "how.inputs.li5":
+        "Tarieven — inkoop- en teruglevertarieven, vaste kosten; ook dynamische tarieven zijn mogelijk.",
+      "how.prod.title": "Hoe de zonne-opbrengst wordt berekend",
+      "how.prod.p1":
+        "PowerPlant gebruikt een lokaal Nederland-instralingsraster (maandgemiddelden), afgeleid van PVGIS (Europese Commissie / JRC). Voor jouw coördinaten zoekt de app de passende stralingsdata op.",
+      "how.prod.p2":
+        "Daarna berekent de app de verwachte productie uit jouw paneelopstelling (Wp, helling, oriëntatie, rendement). Resultaten zijn gebaseerd op maandgemiddelden, niet op het weer van vandaag.",
+      "how.prod.p3":
+        "Adreszoeken verloopt via PDOK (Nederlandse overheid).",
+      "how.prod.whyTitle": "Waarom maandgemiddelden?",
+      "how.prod.whyBody":
+        "Voor een beslissing over panelen of een batterij telt vooral het jaarbeeld, niet één zonnige of bewolkte dag. Maandgemiddelden uit klimaatdata zijn daarvoor stabieler dan korte weersvoorspellingen.",
+      "how.usage.title": "Hoe verbruik en batterij meedoen",
+      "how.usage.p1":
+        "Het verbruik volgt een profiel per maand en per uur (basisverbruik plus apparaten).",
+      "how.usage.p2":
+        "Overtollige zonnestroom kan (als je een batterij invult) eerst worden opgeslagen en later worden gebruikt. Wat overblijft gaat naar het net (teruglevering); tekorten komen van het net (import).",
+      "how.costs.title": "Hoe de kosten worden geschat",
+      "how.costs.p1":
+        "Uit import, export en vaste lasten volgt een indicatief jaarkostenplaatje, plus kerncijfers zoals zelfvoorziening en eigen verbruik van zonnestroom.",
+      "how.costs.p2":
+        "De berekening werkt met aparte import- en exporttarieven (geen saldering). Netbeheerkosten en vermindering energiebelasting zitten niet in de standaardberekening.",
+      "how.costs.whyTitle": "Waarom geen saldering in het model?",
+      "how.costs.whyBody":
+        "In Nederland stopt saldering in 2027. Door import en export apart te rekenen, zie je duidelijker wat zonnestroom en een batterij doen voor je kosten — ook na het einde van saldering en in scenario’s mét dynamische tarieven.",
+      "how.not.title": "Wat PowerPlant niet is",
+      "how.not.li1": "Geen koppeling met je slimme meter of omvormer.",
+      "how.not.li2": "Geen real-time monitoring van productie of verbruik.",
+      "how.not.li3":
+        "Geen garantie op werkelijke besparing of terugverdientijd.",
+      "how.sources.title": "Bronnen",
+      "how.sources.li1":
+        "Instraling: PVGIS © European Commission, JRC (via lokaal NL-raster).",
+      "how.sources.li2": "Adressen: PDOK Locatieserver.",
+      "how.faq.title": "Veelgestelde vragen",
+      "how.faq.q1": "Is dit live data?",
+      "how.faq.a1":
+        "Nee. Het zijn inschattingen op basis van klimaatnormalen en jouw invoer.",
+      "how.faq.q2": "Hoe nauwkeurig is de berekening?",
+      "how.faq.a2":
+        "Indicatief. Echte opbrengst hangt af van schaduw, exacte installatie, gedrag en tarieven. De app geeft een onderbouwd startpunt, geen garantie.",
+      "how.faq.q3": "Rekent PowerPlant met saldering?",
+      "how.faq.a3":
+        "Nee. Saldering stopt in Nederland in 2027. Import en export worden apart gerekend, zodat het effect van panelen en batterij duidelijker blijft.",
+      "how.faq.q4": "Kan ik meerdere dakvlakken invoeren?",
+      "how.faq.a4":
+        "Ja. Je kunt meerdere oriëntaties (dakvlakken) meenemen in de berekening.",
+      "how.faq.q5": "Werkt het met dynamische energieprijzen?",
+      "how.faq.a5":
+        "Ja. Je kunt met dynamische tarieven rekenen naast vaste inkoop- en teruglevertarieven.",
+      "how.faq.q6": "Wat heb ik nodig om te starten?",
+      "how.faq.a6":
+        "Alleen een idee van je locatie, panelen (of plannen), verbruik en eventueel batterij. Geen account, geen meter-koppeling.",
+      "how.faq.q7": "Moet ik een account aanmaken?",
+      "how.faq.a7": "Nee.",
+      "how.faq.q8": "Werkt de app buiten Nederland?",
+      "how.faq.a8":
+        "Locatie en instraling zijn gericht op Nederland.",
+      "how.cta": "Download PowerPlant",
       "privacy.meta.title": "Privacyverklaring — PowerPlant",
+      "privacy.meta.description":
+        "Privacyverklaring van PowerPlant / GenCode Utrecht.",
       "privacy.back": "← Terug naar PowerPlant",
       "privacy.title": "Privacyverklaring",
       "privacy.updated": "Laatst bijgewerkt: 26 oktober 2026",
@@ -163,6 +256,7 @@ window.PowerPlantI18n = (() => {
       "nav.pro": "Pro",
       "nav.screenshots": "Screenshots",
       "nav.download": "Download",
+      "nav.how": "How it works",
       "nav.privacy": "Privacy",
       "nav.lang": "NL",
       "nav.langAria": "Schakel naar Nederlands",
@@ -170,7 +264,7 @@ window.PowerPlantI18n = (() => {
         "Calculate whether solar panels and a battery are worth it",
       "hero.lead":
         "PowerPlant is a calculation tool: enter your situation and get an estimate of production, usage and annual costs.",
-      "hero.ctaPrimary": "Download on Google Play",
+      "hero.ctaPrimary": "Download PowerPlant",
       "hero.ctaSecondary": "Explore features",
       "features.eyebrow": "Features",
       "features.title": "Everything for a clear energy balance",
@@ -201,12 +295,15 @@ window.PowerPlantI18n = (() => {
       "pro.now3": "Multiple panel orientations, for example east–west.",
       "pro.now4":
         "Customize yearly household and appliance usage, and add your own appliances.",
+      "pro.now5": "Dynamic energy rates.",
+      "pro.now6": "Payback calculation for panels and battery.",
+      "pro.now7": "Compare no system, panels only, and panels plus battery.",
+      "pro.now8":
+        "Compare battery size (5–20 kWh) and see when bigger barely pays more.",
+      "pro.now9": "Select from popular energy suppliers.",
       "pro.laterTitle": "Coming later",
-      "pro.later1": "Break-even calculation for panels and battery.",
-      "pro.later2": "Dynamic energy rates.",
-      "pro.later3": "Select from popular energy suppliers.",
-      "pro.later4": "Battery energy trading.",
-      "pro.later5": "And more.",
+      "pro.later1": "Battery energy trading.",
+      "pro.later2": "And more.",
       "screens.eyebrow": "App",
       "screens.title": "A look inside PowerPlant",
       "screens.lead":
@@ -220,17 +317,104 @@ window.PowerPlantI18n = (() => {
       "download.eyebrow": "Download",
       "download.title": "Download PowerPlant",
       "download.lead":
-        "Available on Google Play. Scan or tap the QR code. The App Store is coming soon.",
+        "Available on Google Play and the App Store. Scan or tap the QR code.",
       "download.play": "Google Play",
       "download.appstore": "App Store",
-      "download.soon": "Coming soon",
       "download.playHint": "Scan or tap to download",
-      "download.appstoreHint": "QR code will appear at launch",
+      "download.appstoreHint": "Scan or tap to download",
       "footer.tagline": "Energy balance for Dutch households",
       "footer.company": "GenCode Utrecht",
+      "footer.how": "How it works",
       "footer.privacy": "Privacy Policy",
       "footer.rights": "© 2026 GenCode Utrecht",
+      "how.meta.title":
+        "Calculate solar panels and home battery | How PowerPlant works",
+      "how.meta.description":
+        "Estimate solar yield, usage, battery use and annual costs for your home in the Netherlands. Indicative — not live monitoring.",
+      "how.back": "← Back to PowerPlant",
+      "how.title": "How PowerPlant works",
+      "how.lead":
+        "PowerPlant is a calculation tool, not a live monitoring app. Enter your setup and get an indicative estimate of solar production, usage, battery use and annual costs — so you can judge whether solar panels and a home battery are worth it.",
+      "how.audience":
+        "The app is designed for households in the Netherlands.",
+      "how.who.title": "Who is PowerPlant for?",
+      "how.who.intro": "PowerPlant is useful if you want to:",
+      "how.who.li1":
+        "estimate solar panel yield for your location and roof orientation.",
+      "how.who.li2":
+        "see what a home battery does for self-consumption and annual costs.",
+      "how.who.li3":
+        "calculate ahead without a smart meter, inverter link or account.",
+      "how.who.note":
+        "The app does not replace installer advice or a quote, but helps you form a realistic picture faster.",
+      "how.inputs.title": "What you enter",
+      "how.inputs.li1": "Location — GPS or a Dutch address.",
+      "how.inputs.li2":
+        "Solar panels — capacity (Wp), tilt, orientation and system efficiency (multiple orientations supported).",
+      "how.inputs.li3":
+        "Usage — house type, number of residents and select appliances, or a custom annual usage.",
+      "how.inputs.li4":
+        "Battery — capacity, usable storage and efficiency.",
+      "how.inputs.li5":
+        "Tariffs — import and export rates, fixed costs; dynamic tariffs are also possible.",
+      "how.prod.title": "How solar production is calculated",
+      "how.prod.p1":
+        "PowerPlant uses a local Netherlands irradiance grid (monthly averages) derived from PVGIS (European Commission / JRC). Your coordinates select the matching radiation data.",
+      "how.prod.p2":
+        "Production is then calculated from your panel setup (Wp, tilt, orientation, efficiency). Results use monthly averages, not today’s weather.",
+      "how.prod.p3": "Address lookup uses PDOK (Dutch government).",
+      "how.prod.whyTitle": "Why monthly averages?",
+      "how.prod.whyBody":
+        "Decisions about panels or a battery depend on the yearly picture, not one sunny or cloudy day. Monthly climate averages are more stable for that than short-term weather forecasts.",
+      "how.usage.title": "How usage and battery are modelled",
+      "how.usage.p1":
+        "Usage follows a monthly and hourly profile (base load plus appliances).",
+      "how.usage.p2":
+        "Surplus solar can charge a battery (if configured) and be used later. Remaining surplus is exported; shortfalls are imported from the grid.",
+      "how.costs.title": "How costs are estimated",
+      "how.costs.p1":
+        "From import, export and fixed charges, PowerPlant builds an indicative annual cost picture, plus metrics such as self-sufficiency and solar self-consumption.",
+      "how.costs.p2":
+        "The model uses separate import and export tariffs (no net metering / saldering). Grid operator fees and energy-tax reductions are not included in the standard calculation.",
+      "how.costs.whyTitle": "Why no net metering in the model?",
+      "how.costs.whyBody":
+        "In the Netherlands, net metering (saldering) ends in 2027. By calculating import and export separately, you see more clearly what solar and a battery do to your costs — also after saldering ends, and with dynamic tariffs.",
+      "how.not.title": "What PowerPlant is not",
+      "how.not.li1": "No link to your smart meter or inverter.",
+      "how.not.li2": "No real-time production or usage monitoring.",
+      "how.not.li3": "No guarantee of actual savings or payback.",
+      "how.sources.title": "Sources",
+      "how.sources.li1":
+        "Irradiance: PVGIS © European Commission, JRC (via local NL grid).",
+      "how.sources.li2": "Addresses: PDOK Locatieserver.",
+      "how.faq.title": "FAQ",
+      "how.faq.q1": "Is this live data?",
+      "how.faq.a1":
+        "No — estimates from climate normals and your inputs.",
+      "how.faq.q2": "How accurate is the calculation?",
+      "how.faq.a2":
+        "Indicative. Real yield depends on shading, the exact install, behaviour and tariffs. The app gives a solid starting point, not a guarantee.",
+      "how.faq.q3": "Does PowerPlant use net metering (saldering)?",
+      "how.faq.a3":
+        "No. Net metering (saldering) ends in the Netherlands in 2027. Import and export are calculated separately so the effect of panels and battery stays clearer.",
+      "how.faq.q4": "Can I enter multiple roof faces?",
+      "how.faq.a4":
+        "Yes. Multiple orientations (roof faces) can be included.",
+      "how.faq.q5": "Does it work with dynamic energy prices?",
+      "how.faq.a5":
+        "Yes. You can calculate with dynamic tariffs as well as fixed import and export rates.",
+      "how.faq.q6": "What do I need to get started?",
+      "how.faq.a6":
+        "Only an idea of your location, panels (or plans), usage and optional battery. No account, no meter link.",
+      "how.faq.q7": "Do I need an account?",
+      "how.faq.a7": "No.",
+      "how.faq.q8": "Does it work outside the Netherlands?",
+      "how.faq.a8":
+        "Location and irradiance are focused on the Netherlands.",
+      "how.cta": "Download PowerPlant",
       "privacy.meta.title": "Privacy Policy — PowerPlant",
+      "privacy.meta.description":
+        "Privacy policy for PowerPlant / GenCode Utrecht.",
       "privacy.back": "← Back to PowerPlant",
       "privacy.title": "Privacy Policy",
       "privacy.updated": "Last updated: October 26, 2026",
@@ -343,11 +527,14 @@ window.PowerPlantI18n = (() => {
     });
 
     const titleEl = document.querySelector('meta[name="i18n-title"]');
+    const descKeyEl = document.querySelector('meta[name="i18n-description"]');
     const descEl = document.querySelector('meta[name="description"]');
     const titleKey = titleEl?.getAttribute("content") || "meta.title";
+    const descKey =
+      descKeyEl?.getAttribute("content") || "meta.description";
     if (table[titleKey]) document.title = table[titleKey];
-    if (descEl && table["meta.description"]) {
-      descEl.setAttribute("content", table["meta.description"]);
+    if (descEl && table[descKey]) {
+      descEl.setAttribute("content", table[descKey]);
     }
 
     try {

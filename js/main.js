@@ -1,18 +1,21 @@
 /**
  * Store links and language-specific QR assets.
- * Google Play is live; App Store stays “coming soon” until published.
+ * Google Play and App Store are both live.
  */
 window.PowerPlantConfig = {
   googlePlayUrlNl:
     "https://play.google.com/store/apps/details?id=com.powerplant.powerplant&hl=nl",
   googlePlayUrlEn:
     "https://play.google.com/store/apps/details?id=com.powerplant.powerplant&hl=en",
-  appStoreUrl: "", // set when published on the App Store
+  appStoreUrlNl:
+    "https://apps.apple.com/nl/app/powerplant-zon-batterij/id6835606981",
+  appStoreUrlEn:
+    "https://apps.apple.com/us/app/powerplant-zon-batterij/id6835606981",
   qr: {
-    playNl: "assets/qr/google-play_nl.svg",
-    playEn: "assets/qr/google-play_en.svg",
-    appStoreNl: "assets/qr/app-store_nl.svg",
-    appStoreEn: "assets/qr/app-store_en.svg",
+    playNl: "assets/qr/qrcode_playstore_nl.png",
+    playEn: "assets/qr/qrcode_playstore_en.png",
+    appStoreNl: "assets/qr/qrcode_appstore_nl.png",
+    appStoreEn: "assets/qr/qrcode_appstore_en.png",
   },
 };
 
@@ -48,6 +51,7 @@ window.PowerPlantConfig = {
   function updateStoreUi(lang) {
     const isEn = lang === "en";
     const playUrl = isEn ? cfg.googlePlayUrlEn : cfg.googlePlayUrlNl;
+    const appStoreUrl = isEn ? cfg.appStoreUrlEn : cfg.appStoreUrlNl;
     const playImg = document.getElementById("qr-play-img");
     const appImg = document.getElementById("qr-appstore-img");
 
@@ -57,11 +61,11 @@ window.PowerPlantConfig = {
     }
     if (appImg) {
       appImg.src = isEn ? cfg.qr.appStoreEn : cfg.qr.appStoreNl;
-      appImg.alt = isEn ? "App Store QR code (coming soon)" : "App Store QR-code (binnenkort)";
+      appImg.alt = isEn ? "App Store QR code" : "App Store QR-code";
     }
 
     bindStore("link-play", playUrl, { disabled: false });
-    bindStore("link-appstore", cfg.appStoreUrl, { disabled: true });
+    bindStore("link-appstore", appStoreUrl, { disabled: false });
   }
 
   apply(detectInitialLang());
