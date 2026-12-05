@@ -712,6 +712,108 @@ a:hover {
   color: var(--accent);
 }
 
+/* How-it-works page */
+.how-page {
+  padding: 3rem 1.25rem 5rem;
+}
+
+.how-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.how-inner h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  letter-spacing: -0.03em;
+  margin: 1rem 0 0.85rem;
+}
+
+.how-lead {
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--text);
+  margin: 0 0 0.85rem;
+}
+
+.how-inner h2 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin: 2.25rem 0 0.65rem;
+  letter-spacing: -0.02em;
+  scroll-margin-top: 5.5rem;
+}
+
+.how-inner p,
+.how-inner li {
+  color: var(--muted);
+}
+
+.how-inner ul {
+  padding-left: 1.2rem;
+}
+
+.how-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.85rem;
+  margin: 1.75rem 0 0.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--muted) 22%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--muted) 22%, transparent);
+}
+
+.how-toc a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.how-toc a:hover {
+  color: var(--accent);
+}
+
+.how-note {
+  margin: 1.25rem 0 0;
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border-radius: 0 0.55rem 0.55rem 0;
+}
+
+.how-note h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin: 0 0 0.4rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.how-note p {
+  margin: 0;
+}
+
+.how-faq {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: 0.85rem;
+}
+
+.how-faq-item h3 {
+  font-size: 1.02rem;
+  margin: 0 0 0.3rem;
+  color: var(--text);
+}
+
+.how-faq-item p {
+  margin: 0;
+}
+
+.how-cta-wrap {
+  margin: 2.75rem 0 0;
+}
+
 /* Motion */
 .reveal {
   opacity: 0;
